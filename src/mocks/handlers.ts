@@ -1,7 +1,7 @@
 import { http, HttpResponse } from "msw/http";
 
 export const handlers = [
-  http.get("api/orders", () => {
+  http.get("/api/orders", () => {
     return HttpResponse.json({
       data: [
         {

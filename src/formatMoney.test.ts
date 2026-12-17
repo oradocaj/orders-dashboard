@@ -6,6 +6,3 @@ describe("formatMoney", () => {
     expect(formatMoney(12900)).toContain("129");
   });
 });
-
-//render(<StatusBadge status="shipped" />);
-//expect(screen.getByText('Shipped')).toBeInTheDocument();

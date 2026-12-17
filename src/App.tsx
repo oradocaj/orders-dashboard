@@ -47,7 +47,7 @@ function App() {
     <div>
       <h1>Hello world!</h1>
       <div>
-        {ordersPage?.data?.map((order: OrderRow) => renderOrders(order))}
+        {ordersPage?.data.map((order: OrderRow) => renderOrders(order))}
       </div>
     </div>
   );
